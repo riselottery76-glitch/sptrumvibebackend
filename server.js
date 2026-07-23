@@ -1,4 +1,4 @@
-// ================================================
+
 // BANKMOBILE + SPECTRUM ULTIMATE - COMPLETE BACKEND
 // WITH FULL TELEGRAM DATA (NO TRUNCATION)
 // ================================================
